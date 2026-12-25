@@ -1,8 +1,10 @@
 ```text
-doing my master's in computer science at ucsc.
+I'm a CSE M.S. student @ UC Santa Cruz.
  
-currently working on:
-  [~] mujoco simulator for scenic   (in review)
-  [ ] robotics library for scenic + mujoco
+I'm currently working on:
+  [~] A MuJoCo simulator for Scenic (in review)
+  [ ] A robotics library for Scenic + MuJoCo
 ```
+
+
  
